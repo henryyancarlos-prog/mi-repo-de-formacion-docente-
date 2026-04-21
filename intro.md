@@ -8,3 +8,8 @@ me gusta la musica, y el solfeo, pero tambien me gusta jugar futbol y salir con 
 
 ## un poco de los viajes que he realizado
 he viajado a varios lugares de mi pais, y fuera de el, me gustaria conocer muchos mas lugares.
+
+## tareas que he realizado en la formacion
+- tarea sobre IA
+- tarea sobre n8n
+- tarea sobre Git 
